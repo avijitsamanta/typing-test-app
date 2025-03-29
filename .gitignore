@@ -1,0 +1,18 @@
+# Ignore node_modules in both client and server
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Ignore environment files
+.env
+client/.env
+server/.env
+
+# Ignore build and log files
+client/build/
+server/logs/
+server/*.log
+
+# Ignore dependency lock files (optional)
+client/package-lock.json
+server/package-lock.json
